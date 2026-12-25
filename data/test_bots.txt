@@ -1,0 +1,61 @@
+# Test bots whose messages were written by real people (public sets, see data/README.md). Claude wrote only the options and picked the kinds.
+# No kind of request that is named here, in any language or set, is used for training. dev = for choosing between versions, final = looked at once.
+# option | description | kinds that belong to it. llm_answer: other kinds of the same subject; the rest is filled with messages that fit nothing (clinc.oos).
+## home_bot | Smart home | dev | ask: bot for my lamps, coffee machine and the robot vacuum
+@light_off | The user wants a light off | massive.iot_hue_lightoff
+@light_colour | The user wants another colour of the light | massive.iot_hue_lightchange
+@brighter | The user wants the light brighter | massive.iot_hue_lightup
+@make_coffee | The user wants the coffee machine to make coffee | massive.iot_coffee
+@clean_floor | The user wants the vacuum robot to clean | massive.iot_cleaning
+@llm_answer | Greetings, small talk and what the bot cannot do | massive.iot_wemo_on, massive.iot_wemo_off, massive.iot_hue_lightdim, massive.iot_hue_lighton, clinc.oos
+## table_bot | Restaurants | dev | ask: help me with tables at restaurants
+@book_table | The user wants a table booked | clinc.restaurant_reservation
+@cancel_table | The user wants a booked table cancelled | clinc.cancel_reservation
+@check_table | The user wants to check that their booking stands | clinc.confirm_reservation
+@how_full | The user asks how busy or how long the wait is | clinc.how_busy
+@find_place | The user wants an idea where to eat | clinc.restaurant_suggestion
+@llm_answer | Greetings, small talk and what the bot cannot do | clinc.restaurant_reviews, clinc.accept_reservations, massive.takeaway_order, massive.takeaway_query, clinc.oos
+## song_bot | Music | dev | ask: control my music
+@play | The user wants music played | top.PLAY_MUSIC
+@next | The user wants the next song | top.SKIP_TRACK_MUSIC
+@back | The user wants the song before this one | top.PREVIOUS_TRACK_MUSIC
+@from_start | The user wants the song again from the start | top.REPLAY_MUSIC
+@pause | The user wants the music paused | top.PAUSE_MUSIC
+@llm_answer | Greetings, small talk and what the bot cannot do | top.LIKE_MUSIC, top.DISLIKE_MUSIC, top.CREATE_PLAYLIST_MUSIC, massive.music_query, clinc.what_song, clinc.oos
+## garage_bot | Car care | final | ask: keep track of my car
+@fuel_left | The user asks how much fuel is left or whether it is enough | clinc.gas
+@tyre_air | The user asks how much air is in the tyres | clinc.tire_pressure
+@book_service | The user wants an appointment for the car | clinc.schedule_maintenance
+@last_service | The user asks when the car was last serviced | clinc.last_maintenance
+@llm_answer | Greetings, small talk and what the bot cannot do | clinc.gas_type, clinc.jump_start, clinc.tire_change, clinc.oil_change_how, clinc.mpg, clinc.oos
+## cook_bot | Kitchen helper | final | ask: help me when i cook
+@find_recipe | The user wants to know how a dish is made | clinc.recipe, massive.cooking_recipe
+@cook_time | The user asks how long a dish has to cook | clinc.cook_time
+@count_calories | The user wants to know the calories of a food | clinc.calories
+@swap_ingredient | The user asks what can replace an ingredient | clinc.ingredient_substitution
+@llm_answer | Greetings, small talk and what the bot cannot do | clinc.food_last, clinc.nutrition_info, clinc.meal_suggestion, clinc.ingredients_list, clinc.oos
+## clock_bot | Kitchen timers | final | ask: timer for the kitchen
+@start_timer | The user wants a timer started | top.CREATE_TIMER
+@time_left | The user asks how much time is left | top.GET_TIMER
+@pause_timer | The user wants the timer paused | top.PAUSE_TIMER
+@add_time | The user wants more time on the timer | top.ADD_TIME_TIMER
+@go_on | The user wants a paused timer to go on | top.RESUME_TIMER
+@llm_answer | Greetings, small talk and what the bot cannot do | top.RESTART_TIMER, top.SUBTRACT_TIME_TIMER, top.UNSUPPORTED_TIMER, clinc.timer, clinc.oos
+## leave_bot | Days off and pay | final | ask: track my days off and salary
+@days_left | The user asks how many days off they have left | clinc.pto_balance
+@ask_days | The user wants to ask for days off | clinc.pto_request
+@request_status | The user asks whether their days off were approved | clinc.pto_request_status
+@days_used | The user asks how many days off they have taken | clinc.pto_used
+@pay_day | The user asks when they get their pay | clinc.payday
+@llm_answer | Greetings, small talk and what the bot cannot do | clinc.w2, clinc.income, clinc.direct_deposit, clinc.taxes, clinc.rollover_401k, clinc.oos
+## list_bot | Lists | final | ask: keep my lists
+@show_list | The user wants to see their lists or what is on one | massive.lists_query
+@add_item | The user wants a new list or something added to one | massive.lists_createoradd
+@remove_item | The user wants a list or something on it deleted | massive.lists_remove
+@llm_answer | Greetings, small talk and what the bot cannot do | clinc.order, clinc.order_status, massive.qa_stock, clinc.oos
+## transfer_bot | Bank transfers | final | ask: help with my bank transfers
+@cancel_transfer | The user wants a transfer stopped or taken back | banking.cancel_transfer
+@how_long | The user asks how long a transfer takes | banking.transfer_timing
+@not_arrived | The receiver did not get the money | banking.transfer_not_received_by_recipient
+@fee | The user asks about a fee for a transfer | banking.transfer_fee_charged
+@llm_answer | Greetings, small talk and what the bot cannot do | banking.receiving_money, banking.beneficiary_not_allowed, banking.pending_transfer, banking.declined_transfer, banking.failed_transfer, clinc.oos

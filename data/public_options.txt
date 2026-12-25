@@ -1,0 +1,330 @@
+# What each kind of request in the public sets means, so that Laya can read it as an option. set.kind | meaning
+clinc.accept_reservations | The user asks whether a restaurant takes reservations
+clinc.account_blocked | The user asks why their bank account is blocked
+clinc.alarm | The user wants an alarm set
+clinc.application_status | The user asks how far their credit card application is
+clinc.apr | The user asks for the yearly interest rate of their credit card
+clinc.are_you_a_bot | The user asks whether they talk to a machine or a person
+clinc.balance | The user wants to know how much money is in their account
+clinc.bill_balance | The user wants to know how high a bill is
+clinc.bill_due | The user wants to know when a bill has to be paid
+clinc.book_flight | The user wants a flight booked or found
+clinc.book_hotel | The user wants a hotel room booked or found
+clinc.calculator | The user wants something calculated
+clinc.calendar | The user wants to know what is in their calendar
+clinc.calendar_update | The user wants an event added to or removed from the calendar
+clinc.calories | The user wants to know how many calories a food has
+clinc.cancel | The user wants the current action stopped
+clinc.cancel_reservation | The user wants a table reservation cancelled
+clinc.car_rental | The user wants to rent a car
+clinc.card_declined | The user asks why their card was refused
+clinc.carry_on | The user asks about the rules for hand luggage
+clinc.change_accent | The user wants the assistant to speak with another accent
+clinc.change_ai_name | The user wants to give the assistant another name
+clinc.change_language | The user wants the assistant to use another language
+clinc.change_speed | The user wants the assistant to speak faster or slower
+clinc.change_user_name | The user wants to be called by another name
+clinc.change_volume | The user wants the sound louder or quieter
+clinc.confirm_reservation | The user wants to check that a table reservation stands
+clinc.cook_time | The user asks how long a dish has to cook
+clinc.credit_limit | The user asks how high their credit limit is
+clinc.credit_limit_change | The user wants a higher or lower credit limit
+clinc.credit_score | The user wants to know their credit score
+clinc.current_location | The user wants to know where they are
+clinc.damaged_card | The user reports that their card is broken
+clinc.date | The user asks for the date
+clinc.definition | The user asks what a word means
+clinc.direct_deposit | The user wants to set up or asks about direct deposit of their pay
+clinc.directions | The user wants to know the way to a place
+clinc.distance | The user asks how far or how long it is to a place
+clinc.do_you_have_pets | The user asks the assistant about pets
+clinc.exchange_rate | The user asks how much one currency is worth in another
+clinc.expiration_date | The user asks when their card expires
+clinc.find_phone | The user cannot find their phone and wants help
+clinc.flight_status | The user asks whether a flight is on time, boards or has landed
+clinc.flip_coin | The user wants a coin tossed
+clinc.food_last | The user asks how long a food stays good
+clinc.freeze_account | The user wants their bank account frozen
+clinc.fun_fact | The user wants an interesting fact
+clinc.gas | The user asks how much fuel is left or whether it is enough
+clinc.gas_type | The user asks which fuel their car needs
+clinc.goodbye | The user says goodbye
+clinc.greeting | The user says hello or asks how the assistant is
+clinc.how_busy | The user asks how full a restaurant is at a time
+clinc.how_old_are_you | The user asks the age of the assistant
+clinc.improve_credit_score | The user asks how to raise their credit score
+clinc.income | The user asks how much they earn
+clinc.ingredient_substitution | The user asks whether one ingredient can replace another
+clinc.ingredients_list | The user asks which ingredients a dish needs
+clinc.insurance | The user asks about their insurance plan or benefits
+clinc.insurance_change | The user wants another or a new insurance plan
+clinc.interest_rate | The user asks for the interest rate of their account
+clinc.international_fees | The user asks about card fees in other countries
+clinc.international_visa | The user asks whether a visa is needed for a trip
+clinc.jump_start | The user asks how to start a car with an empty battery
+clinc.last_maintenance | The user asks when their car was last serviced
+clinc.lost_luggage | The user reports or looks for lost luggage
+clinc.make_call | The user wants somebody called
+clinc.maybe | The user is not sure and says neither yes nor no
+clinc.meal_suggestion | The user wants an idea what to eat or cook
+clinc.meaning_of_life | The user asks about the meaning of life
+clinc.measurement_conversion | The user wants a measure converted into another unit
+clinc.meeting_schedule | The user asks when their meetings are
+clinc.min_payment | The user asks for the smallest amount they have to pay on a bill
+clinc.mpg | The user asks how far their car gets with its fuel
+clinc.new_card | The user wants to apply for a new credit card
+clinc.next_holiday | The user asks when the next holiday is
+clinc.next_song | The user wants to skip to the next song
+clinc.no | The user says no
+clinc.nutrition_info | The user asks what nutrients a food has
+clinc.oil_change_how | The user asks how to change the oil of a car
+clinc.oil_change_when | The user asks when their next oil change is due
+clinc.order | The user wants something ordered or bought
+clinc.order_checks | The user wants new checks for their bank account
+clinc.order_status | The user asks where something they ordered is
+clinc.pay_bill | The user wants a bill paid
+clinc.payday | The user asks when they get their pay
+clinc.pin_change | The user wants another PIN or forgot it
+clinc.play_music | The user wants music played
+clinc.plug_type | The user asks which plug or adapter a country needs
+clinc.pto_balance | The user asks how many days off they have left
+clinc.pto_request | The user wants to ask for days off
+clinc.pto_request_status | The user asks whether their days off were approved
+clinc.pto_used | The user asks how many days off they have taken
+clinc.recipe | The user wants to know how a dish is made
+clinc.redeem_rewards | The user wants to use the reward points of their card
+clinc.reminder | The user asks which reminders they have
+clinc.reminder_update | The user wants to be reminded of something
+clinc.repeat | The user wants the last answer again
+clinc.replacement_card_duration | The user asks how long a new card takes to arrive
+clinc.report_fraud | The user reports a payment on their card that is not theirs
+clinc.report_lost_card | The user reports that their card is lost or stolen
+clinc.reset_settings | The user wants all settings back to the start
+clinc.restaurant_reservation | The user wants a table booked
+clinc.restaurant_reviews | The user asks how good a restaurant is
+clinc.restaurant_suggestion | The user wants an idea where to eat
+clinc.rewards_balance | The user asks how many reward points they have
+clinc.roll_dice | The user wants dice rolled
+clinc.rollover_401k | The user asks how to move their retirement savings
+clinc.routing | The user asks for the routing number of their bank
+clinc.schedule_maintenance | The user wants an appointment to service their car
+clinc.schedule_meeting | The user wants a meeting or room booked
+clinc.share_location | The user wants to send their location to somebody
+clinc.shopping_list | The user asks what is on their shopping list
+clinc.shopping_list_update | The user wants something put on or taken off the shopping list
+clinc.smart_home | The user wants lights, doors or devices at home controlled
+clinc.spelling | The user asks how a word is spelled
+clinc.spending_history | The user asks how much they spent on something
+clinc.sync_device | The user wants a phone or device connected
+clinc.taxes | The user asks about their taxes
+clinc.tell_joke | The user wants a joke
+clinc.text | The user wants a text message sent
+clinc.thank_you | The user says thanks
+clinc.time | The user asks what time it is
+clinc.timer | The user wants a timer set
+clinc.timezone | The user asks for the time zone of a place
+clinc.tire_change | The user asks how to change a tyre
+clinc.tire_pressure | The user asks how much air is in their tyres
+clinc.todo_list | The user asks what is on their to-do list
+clinc.todo_list_update | The user wants something put on or taken off the to-do list
+clinc.traffic | The user asks how the traffic is
+clinc.transactions | The user wants to see their last payments
+clinc.transfer | The user wants money moved between accounts
+clinc.translate | The user wants something translated
+clinc.travel_alert | The user asks whether it is safe to travel to a place
+clinc.travel_notification | The user tells the bank that they will travel
+clinc.travel_suggestion | The user wants to know what to see or do at a place
+clinc.uber | The user wants a taxi or ride
+clinc.update_playlist | The user wants a song added to a playlist
+clinc.user_name | The user asks by which name the assistant knows them
+clinc.vaccines | The user asks which vaccinations a trip needs
+clinc.w2 | The user wants their tax form from work
+clinc.weather | The user wants the weather or a forecast
+clinc.what_are_your_hobbies | The user asks what the assistant does for fun
+clinc.what_can_i_ask_you | The user asks what the assistant can do
+clinc.what_is_your_name | The user asks for the name of the assistant
+clinc.what_song | The user asks which song is playing
+clinc.where_are_you_from | The user asks where the assistant comes from
+clinc.whisper_mode | The user wants the assistant to whisper
+clinc.who_do_you_work_for | The user asks for whom the assistant works
+clinc.who_made_you | The user asks who built the assistant
+clinc.yes | The user says yes
+massive.calendar_set | The user wants an event or reminder put into the calendar
+massive.play_music | The user wants a song, artist or kind of music played
+massive.weather_query | The user wants the weather or a forecast
+massive.general_quirky | Small talk, feelings, opinions and odd questions to the assistant
+massive.calendar_query | The user wants to know which events or reminders they have
+massive.qa_factoid | The user asks for a fact about a person, place or thing
+massive.news_query | The user wants the latest news
+massive.email_query | The user wants to know whether there are new or certain emails
+massive.email_sendemail | The user wants an email written, sent or answered
+massive.datetime_query | The user asks for the time or date, here or in another place
+massive.calendar_remove | The user wants an event or reminder deleted
+massive.social_post | The user wants something posted on a social network
+massive.play_radio | The user wants a radio station played
+massive.qa_definition | The user asks what a word or thing is
+massive.cooking_recipe | The user wants a recipe or asks how to cook something
+massive.transport_query | The user asks for train times, a route or the way
+massive.lists_query | The user wants to see their lists or what is on one
+massive.play_podcasts | The user wants a podcast played
+massive.recommendation_events | The user wants to know what is going on nearby
+massive.alarm_set | The user wants an alarm set
+massive.lists_remove | The user wants a list or something on it deleted
+massive.lists_createoradd | The user wants a new list or something added to one
+massive.recommendation_locations | The user looks for a shop, restaurant or place nearby
+massive.play_audiobook | The user wants an audiobook played or continued
+massive.music_query | The user asks which song or artist this is
+massive.iot_hue_lightoff | The user wants the light off
+massive.qa_currency | The user asks for an exchange rate
+massive.qa_stock | The user asks for the price of a share
+massive.transport_ticket | The user wants a train or plane ticket booked
+massive.iot_hue_lightchange | The user wants another colour of the light
+massive.alarm_query | The user asks which alarms are set
+massive.takeaway_query | The user asks about delivery or an order of food
+massive.takeaway_order | The user wants food ordered
+massive.iot_coffee | The user wants the coffee machine to make coffee
+massive.play_game | The user wants to play a game
+massive.email_querycontact | The user asks for the address, number or details of a contact
+massive.music_likeness | The user says which music they like or wants it saved
+massive.audio_volume_mute | The user wants silence
+massive.transport_traffic | The user asks how the traffic is
+massive.social_query | The user wants to know what is new on their social networks
+massive.transport_taxi | The user wants a taxi
+massive.iot_cleaning | The user wants the vacuum robot to clean
+massive.audio_volume_up | The user wants the sound louder
+massive.qa_maths | The user wants something calculated
+massive.iot_hue_lightup | The user wants the light brighter
+massive.iot_hue_lightdim | The user wants the light darker
+massive.alarm_remove | The user wants an alarm deleted or switched off
+massive.general_joke | The user wants a joke
+massive.recommendation_movies | The user wants to know which films are on or good
+massive.datetime_convert | The user wants a time converted to another time zone
+massive.iot_wemo_off | The user wants a socket or device switched off
+massive.audio_volume_down | The user wants the sound quieter
+massive.email_addcontact | The user wants a new contact saved
+massive.music_settings | The user wants repeat, shuffle or other music settings changed
+massive.iot_wemo_on | The user wants a socket or device switched on
+top.GET_WEATHER | The user wants the weather or a forecast
+top.CREATE_ALARM | The user wants an alarm set
+top.CREATE_REMINDER | The user wants to be reminded of something
+top.SEND_MESSAGE | The user wants a message sent to somebody
+top.GET_EVENT | The user wants to know which events take place
+top.GET_INFO_TRAFFIC | The user asks how the traffic is
+top.PLAY_MUSIC | The user wants music played
+top.CREATE_TIMER | The user wants a timer started
+top.DELETE_ALARM | The user wants an alarm deleted
+top.GET_ALARM | The user wants to see their alarms
+top.GET_ESTIMATED_DURATION | The user asks how long a drive takes
+top.DELETE_REMINDER | The user wants a reminder deleted
+top.GET_TIMER | The user asks how much time is left on the timer
+top.UPDATE_ALARM | The user wants the time of an alarm changed
+top.SILENCE_ALARM | The user wants a ringing alarm to be quiet
+top.GET_REMINDER | The user wants to see their reminders
+top.GET_DISTANCE | The user asks how far a place is
+top.PAUSE_TIMER | The user wants the timer paused
+top.GET_MESSAGE | The user wants to read or hear their messages
+top.GET_ESTIMATED_ARRIVAL | The user asks when they will arrive
+top.GET_DIRECTIONS | The user wants to know the way to a place
+top.SNOOZE_ALARM | The user wants the alarm to ring again a little later
+top.SKIP_TRACK_MUSIC | The user wants the next song
+top.ADD_TIME_TIMER | The user wants more time on the timer
+top.REPLAY_MUSIC | The user wants the song again from the start
+top.DELETE_TIMER | The user wants the timer deleted
+top.RESUME_TIMER | The user wants a paused timer to go on
+top.PREVIOUS_TRACK_MUSIC | The user wants the song before this one
+top.PAUSE_MUSIC | The user wants the music paused
+top.UPDATE_REMINDER_DATE_TIME | The user wants a reminder at another time
+top.RESTART_TIMER | The user wants the timer started again from the beginning
+top.GET_ESTIMATED_DEPARTURE | The user asks when they have to leave
+top.STOP_MUSIC | The user wants the music stopped
+top.UPDATE_TIMER | The user wants the time of a timer changed
+top.REACT_MESSAGE | The user wants to react to a message with a like or heart
+top.REMOVE_FROM_PLAYLIST_MUSIC | The user wants a song taken off a playlist
+top.SUBTRACT_TIME_TIMER | The user wants less time on the timer
+top.ADD_TO_PLAYLIST_MUSIC | The user wants a song added to a playlist
+top.LIKE_MUSIC | The user says that they like the song
+top.DISLIKE_MUSIC | The user says that they do not like the song
+top.GET_INFO_ROAD_CONDITION | The user asks whether the roads are wet, icy or closed
+top.CREATE_PLAYLIST_MUSIC | The user wants a new playlist
+top.LOOP_MUSIC | The user wants the song repeated all the time
+top.START_SHUFFLE_MUSIC | The user wants the songs in a mixed order
+top.GET_REMINDER_DATE_TIME | The user asks when a reminder is
+top.GET_SUNSET | The user asks when the sun sets
+top.GET_SUNRISE | The user asks when the sun rises
+banking.Refund_not_showing_up | The user misses a refund on their statement
+banking.activate_my_card | The user wants to activate a new card
+banking.age_limit | The user asks how old one must be for an account
+banking.apple_pay_or_google_pay | The user asks about paying with their phone
+banking.atm_support | The user asks which cash machines they can use
+banking.automatic_top_up | The user asks about adding money automatically
+banking.balance_not_updated_after_bank_transfer | A bank transfer does not show in the balance yet
+banking.balance_not_updated_after_cheque_or_cash_deposit | A cheque or cash that was paid in does not show in the balance yet
+banking.beneficiary_not_allowed | A transfer to a certain receiver is not possible
+banking.cancel_transfer | The user wants a transfer stopped or taken back
+banking.card_about_to_expire | The card expires soon and the user wants a new one
+banking.card_acceptance | The user asks where the card can be used
+banking.card_arrival | The user waits for a card that was ordered
+banking.card_delivery_estimate | The user asks how long delivery of a card takes
+banking.card_linking | The user wants a card added to the app
+banking.card_not_working | The card does not work
+banking.card_payment_fee_charged | The user asks about a fee for paying by card
+banking.card_payment_not_recognised | The user sees a card payment that is not theirs
+banking.card_payment_wrong_exchange_rate | A card payment abroad was charged at a wrong exchange rate
+banking.card_swallowed | A cash machine kept the card
+banking.cash_withdrawal_charge | The user asks about a fee for taking out cash
+banking.cash_withdrawal_not_recognised | The user sees a cash withdrawal that is not theirs
+banking.change_pin | The user wants another PIN
+banking.compromised_card | The user thinks that others use their card details
+banking.contactless_not_working | Paying without contact does not work
+banking.country_support | The user asks in which countries the bank works
+banking.declined_card_payment | A payment by card was refused
+banking.declined_cash_withdrawal | The cash machine gave no money
+banking.declined_transfer | A transfer was refused
+banking.direct_debit_payment_not_recognised | The user sees a direct debit that is not theirs
+banking.disposable_card_limits | The user asks for the limits of one-time cards
+banking.edit_personal_details | The user wants their name, address or other details changed
+banking.exchange_charge | The user asks what changing currencies costs
+banking.exchange_rate | The user asks for the exchange rate
+banking.exchange_via_app | The user wants to change currencies in the app
+banking.extra_charge_on_statement | The user sees a small extra charge on the statement
+banking.failed_transfer | A transfer did not work
+banking.fiat_currency_support | The user asks which currencies can be held or exchanged
+banking.get_disposable_virtual_card | The user wants a one-time card
+banking.get_physical_card | The user asks for the PIN or how to get the real card
+banking.getting_spare_card | The user wants a second card
+banking.getting_virtual_card | The user wants a virtual card
+banking.lost_or_stolen_card | The card is lost or stolen
+banking.lost_or_stolen_phone | The phone with the app is lost or stolen
+banking.order_physical_card | The user wants to order a real card
+banking.passcode_forgotten | The user forgot the code of the app
+banking.pending_card_payment | A card payment is still waiting
+banking.pending_cash_withdrawal | A cash withdrawal is still waiting
+banking.pending_top_up | Money that was added is still waiting
+banking.pending_transfer | A transfer is still waiting
+banking.pin_blocked | The PIN is blocked after wrong tries
+banking.receiving_money | The user asks how to receive money or their pay
+banking.request_refund | The user wants their money back for something they bought
+banking.reverted_card_payment | A card payment was given back
+banking.supported_cards_and_currencies | The user asks which cards and currencies can add money
+banking.terminate_account | The user wants to close the account
+banking.top_up_by_bank_transfer_charge | The user asks about a fee for adding money by transfer
+banking.top_up_by_card_charge | The user asks about a fee for adding money by card
+banking.top_up_by_cash_or_cheque | The user wants to add money with cash or a cheque
+banking.top_up_failed | Adding money did not work
+banking.top_up_limits | The user asks how much money can be added
+banking.top_up_reverted | Money that was added disappeared again
+banking.topping_up_by_card | The user asks how to add money with a card
+banking.transaction_charged_twice | The same payment was charged twice
+banking.transfer_fee_charged | The user asks about a fee for a transfer
+banking.transfer_into_account | The user asks how to move money into the account
+banking.transfer_not_received_by_recipient | The receiver did not get the transfer
+banking.transfer_timing | The user asks how long a transfer takes
+banking.unable_to_verify_identity | Proving the identity did not work
+banking.verify_my_identity | The user asks how to prove their identity
+banking.verify_source_of_funds | The user asks how to show where their money comes from
+banking.verify_top_up | The user asks about the code to confirm adding money
+banking.virtual_card_not_working | A virtual card does not work
+banking.visa_or_mastercard | The user asks for Visa or Mastercard
+banking.why_verify_identity | The user asks why they must prove their identity
+banking.wrong_amount_of_cash_received | The cash machine gave the wrong amount
+banking.wrong_exchange_rate_for_cash_withdrawal | Cash abroad was charged at a wrong exchange rate

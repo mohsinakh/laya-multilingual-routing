@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+laya-multilingual/
+laya-multilingual-routing/
+runs/
+data/public/
+data/public.jsonl
+data/test_bots.json
+*.safetensors
+*.pt
+.DS_Store
